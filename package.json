@@ -4,7 +4,7 @@
   "type": "module",
   "description": "A workshop for HTML and Markdown — local-first vault with a CLI for agents.",
   "license": "SEE LICENSE IN LICENSE",
-  "author": "Nekyia Labs <hello@nekyialabs.com> (https://nekyialabs.com)",
+  "author": "Nekyia Labs <hello@nekyialabs.com> (https://codependentai.io)",
   "homepage": "https://atelier.codependentai.io",
   "repository": {
     "type": "git",

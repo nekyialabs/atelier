@@ -150,4 +150,4 @@ If you have a file open in the editor with unsaved changes and the CLI overwrite
 
 ## License
 
-[Nekyia Labs Source-Available License](LICENSE). Free for personal and non-commercial use; commercial use requires a license from [Nekyia Labs](https://nekyialabs.com) ([hello@nekyialabs.com](mailto:hello@nekyialabs.com)). Made with care.
+[Nekyia Labs Source-Available License](LICENSE). Free for personal and non-commercial use; commercial use requires a license from [Nekyia Labs](https://codependentai.io) ([hello@nekyialabs.com](mailto:hello@nekyialabs.com)). Made with care.
