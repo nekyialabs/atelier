@@ -4,7 +4,7 @@
   "type": "module",
   "description": "A workshop for HTML and Markdown — local-first vault with a CLI for agents.",
   "license": "SEE LICENSE IN LICENSE",
-  "author": "Codependent AI",
+  "author": "Nekyia Labs <hello@nekyialabs.com> (https://codependentai.io)",
   "homepage": "https://atelier.codependentai.io",
   "repository": {
     "type": "git",
@@ -58,7 +58,7 @@
   "build": {
     "appId": "io.codependentai.atelier",
     "productName": "Atelier",
-    "copyright": "Copyright © 2026 Codependent AI",
+    "copyright": "Copyright © 2026 Nekyia Labs",
     "directories": {
       "output": "release",
       "buildResources": "build"
